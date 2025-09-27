@@ -1,0 +1,8 @@
+[package]
+name = "xlstest"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+rust_xlsxwriter = "0.90.2"
+umya-spreadsheet = "2.3.3"
